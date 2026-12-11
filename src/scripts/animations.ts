@@ -9,7 +9,7 @@ export const animateModalOpen = (content: HTMLElement): void => {
         opacity: [0, 1],
         rotate: [-2, 0],
         duration: 400,
-        easing: "easeOutCubic",
+        ease: "outCubic",
         delay: 100,
     });
 };
@@ -23,7 +23,7 @@ export const animateModalClose = (content: HTMLElement, onComplete: () => void):
         opacity: [1, 0],
         rotate: [0, -1],
         duration: 250,
-        easing: "easeInQuart",
+        ease: "inQuart",
         onComplete: onComplete,
     });
 };
@@ -36,7 +36,7 @@ export const animateThemeIcon = (icon: HTMLElement): void => {
         scale: [0.5, 1],
         opacity: [0, 1],
         duration: 450,
-        easing: "easeOutCubic",
+        ease: "outCubic",
     });
 };
 
@@ -44,6 +44,6 @@ export const animateButtonHover = (button: HTMLElement, isEntering: boolean): vo
     animate(button, {
         translateY: isEntering ? -5 : 0,
         duration: 300,
-        easing: "easeOutCubic",
+        ease: "outCubic",
     });
 };
