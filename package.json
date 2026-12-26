@@ -11,14 +11,14 @@
         "format:check": "prettier --check ."
     },
     "dependencies": {
-        "@astrojs/node": "^11.2.1",
+        "@astrojs/node": "^11.2.2",
         "@astrojs/sitemap": "^3.7.8",
         "@iconify-json/bi": "^1.2.7",
-        "@iconify-json/devicon": "^1.2.92",
-        "@iconify-json/devicon-plain": "^1.2.83",
+        "@iconify-json/devicon": "^1.2.95",
+        "@iconify-json/devicon-plain": "^1.2.86",
         "@tailwindcss/vite": "^4.3.5",
         "animejs": "^5.1.0",
-        "astro": "^7.4.14",
+        "astro": "^7.5.3",
         "astro-icon": "^1.2.0",
         "tailwindcss": "^4.3.3"
     },
