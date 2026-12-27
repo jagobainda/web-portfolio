@@ -36,6 +36,8 @@
         "tar": "^7.5.21",
         "smol-toml": "^1.8.1",
         "svgo": "^4.1.0",
-        "@iconify/tools": "^5.0.12"
+        "@iconify/tools": "^5.0.12",
+        "css-what": "^8.1.0",
+        "css-select": "^7.0.0"
     }
 }
