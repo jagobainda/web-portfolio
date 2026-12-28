@@ -74,7 +74,7 @@ Content is stored as separate JSON files per locale inside `src/content/`.
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (LTS recommended)
+- [Node.js](https://nodejs.org/) 26 LTS or later
 
 ### Install dependencies
 
